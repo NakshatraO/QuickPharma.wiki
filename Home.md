@@ -1,4 +1,1 @@
-<html>
-<head><title>hello</title></head>
-<body>world</body>
-</html>
+.
